@@ -85,14 +85,14 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=trisha-developer&theme=cobalt&hide_border=false&count_private=false" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=trisha-developer&theme=cobalt&hide_border=false&layout=compact" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=dev-by-trisha&theme=cobalt&hide_border=false&count_private=false" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dev-by-trisha&theme=cobalt&hide_border=false&layout=compact" />
   <br>
-  <img src="https://streak-stats.demolab.com/?user=trisha-developer&theme=cobalt&hide_border=false" />
+  <img src="https://streak-stats.demolab.com/?user=dev-by-trisha&theme=cobalt&hide_border=false" />
 </div>
 
 <p align="center">
-  Readme file: <a href="https://dev-by-trisha.github.io/trisha-developer/">Click Me!</a>
+  Readme file: <a href="https://dev-by-trisha.github.io/dev-by-trisha/">Click Me!</a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=true&color=gradient" />
