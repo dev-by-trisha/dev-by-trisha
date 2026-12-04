@@ -1,7 +1,7 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=true&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient" />
 
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=trisha-developer.trisha-developer&left_color=hotpink&right_color=darkred&left_text=Viewers%20" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=trrisha68.trrisha68&left_color=hotpink&right_color=darkred&left_text=Viewers%20" />
   <br>
   <h3>Hi, I'M Trisha🌸</h3>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C9E&center=true&vCenter=true&width=435&lines=BCA+Student;Learning+PHP+%26+Backend;Building+practical+projects" />
@@ -34,8 +34,8 @@
 <div align="center">
   <a href="mailto:hey.trisha.dev@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="35" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/devtrisha/"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="LinkedIn" /></a>
-  <a href="https://trisha-developer.github.io/My_Portfolio/"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=githubpages&label=&color=F75C9E&logoColor=white&style=for-the-badge" height="35" alt="Portfolio" /></a>
-  <a href="https://github.com/trisha-developer?tab=repositories"><img src="https://img.shields.io/static/v1?message=Projects&logo=github&label=&color=9B5DE5&logoColor=white&style=for-the-badge" height="35" alt="Projects" /></a>
+  <a href="https://trrisha68.github.io/My_Portfolio/"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=githubpages&label=&color=F75C9E&logoColor=white&style=for-the-badge" height="35" alt="Portfolio" /></a>
+  <a href="https://github.com/trrisha68?tab=repositories"><img src="https://img.shields.io/static/v1?message=Projects&logo=github&label=&color=9B5DE5&logoColor=white&style=for-the-badge" height="35" alt="Projects" /></a>
   <a href="#"><img src="https://img.shields.io/static/v1?message=Resume&logo=readme&label=&color=hotpink&logoColor=white&style=for-the-badge" height="35" alt="Resume" /></a>
 </div>
 
@@ -76,23 +76,23 @@
 
 | Project | Description |
 |---------|-------------|
-| 🎮 [Rock Paper Scissors](https://github.com/trisha-developer) | JavaScript-based interactive game |
-| ❌ [Tic Tac Toe](https://github.com/trisha-developer) | Beginner-level JavaScript game |
-| 🌐 [Portfolio Website](https://trisha-developer.github.io/My_Portfolio/) | Personal developer portfolio |
-| 🛒 [E-Commerce UI](https://github.com/trisha-developer) | Responsive e-commerce website |
-| 🔐 [Login & Registration System](https://github.com/trisha-developer) | PHP authentication with password hashing |
+| 🎮 [Rock Paper Scissors] | JavaScript-based interactive game |
+| ❌ [Tic Tac Toe](https://github.com/trrisha68) | Beginner-level JavaScript game |
+| 🌐 [Portfolio Website](https://trrisha68.github.io/My_Portfolio/) | Personal developer portfolio |
+| 🛒 [E-Commerce UI](https://github.com/trrisha68) | Responsive e-commerce website |
+| 🔐 [Login & Registration System] | PHP authentication with password hashing |
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=dev-by-trisha&theme=cobalt&hide_border=false&count_private=false" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dev-by-trisha&theme=cobalt&hide_border=false&layout=compact" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=trrisha68&theme=cobalt&hide_border=false&count_private=false" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=trrisha68&theme=cobalt&hide_border=false&layout=compact" />
   <br>
-  <img src="https://streak-stats.demolab.com/?user=dev-by-trisha&theme=cobalt&hide_border=false" />
+  <img src="https://streak-stats.demolab.com/?user=trrisha68&theme=cobalt&hide_border=false" />
 </div>
 
 <p align="center">
-  Readme file: <a href="https://dev-by-trisha.github.io/dev-by-trisha/">Click Me!</a>
+  Readme file: <a href="https://dev-by-trisha.github.io/trrisha68/">Click Me!</a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=true&color=gradient" />
